@@ -66,7 +66,7 @@ A common question when beginning an iOS project is whether to write all views in
 * Custom fonts and UI elements are represented visually in Storyboards, giving you a much better idea of the final appearance while designing.
 * For [size classes][size-classes], Interface Builder gives you a live layout preview for the devices of your choice, including iPad split-screen multitasking.
 
-[size-classes]: http://futurice.com/blog/adaptive-views-in-ios-8
+[size-classes]: https://futurice.com/blog/adaptive-views-in-ios-8
 
 #### Why not both?
 To get the best of both worlds, you can also take a hybrid approach: Start off by sketching the initial design with Storyboards, which are great for tinkering and quick changes. You can even invite designers to participate in this process. As the UI matures and reliability becomes more important, you then transition into a code-based setup that's easier to maintain and collaborate on.
@@ -103,7 +103,7 @@ Note that from now on, you'll need to open the `.xcworkspace` file instead of `.
 will update all pods to the newest versions permitted by the Podfile. You can use a wealth of [operators][cocoapods-pod-syntax] to specify your exact version requirements.
 
 [cocoapods]: https://cocoapods.org/
-[cocoapods-pod-syntax]: http://guides.cocoapods.org/syntax/podfile.html#pod
+[cocoapods-pod-syntax]: https://guides.cocoapods.org/syntax/podfile.html#pod
 [committing-pods]: https://www.dzombak.com/blog/2014/03/including-pods-in-source-control.html
 [committing-pods-cocoapods]: https://guides.cocoapods.org/using/using-cocoapods.html#should-i-check-the-pods-directory-into-source-control
 
@@ -116,7 +116,7 @@ There is no centralized repository of projects, which means any library that can
 To get started, follow the [instructions][carthage-instructions] in Carthage's documentation.
 
 [carthage]: https://github.com/Carthage/Carthage
-[simple-made-easy]: http://www.infoq.com/presentations/Simple-Made-Easy
+[simple-made-easy]: https://www.infoq.com/presentations/Simple-Made-Easy
 [carthage-instructions]: https://github.com/Carthage/Carthage#installing-carthage
 
 ### Project Structure
@@ -142,7 +142,7 @@ For more complex translations such as plural forms that depending on a number of
 Find more information about localization in [these presentation slides][l10n-slides] from the February 2012 HelsinkiOS meetup. Most of the talk is still relevant.
 
 [stringsdict-format]: https://developer.apple.com/library/prerelease/ios/documentation/MacOSX/Conceptual/BPInternational/StringsdictFileFormat/StringsdictFileFormat.html
-[language-plural-rules]: http://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html
+[language-plural-rules]: https://www.unicode.org/cldr/charts/latest/supplemental/language_plural_rules.html
 [l10n-slides]: https://speakerdeck.com/hasseg/localization-practicum
 
 #### Constants
@@ -152,7 +152,7 @@ Keep your constants' scope as small as possible. For instance, when you only nee
 ```swift
 
 enum Config {
-    static let baseURL = NSURL(string: "http://www.example.org/")!
+    static let baseURL = NSURL(string: "https://www.example.org/")!
     static let splineReticulatorName = "foobar"
 }
 
@@ -195,7 +195,7 @@ Use these resources to gather the data necessary for making this choice:
 * Official “first-party” resources:
     * [Apple’s world-wide iOS version penetration statistics](https://developer.apple.com/support/app-store/): The primary public source for version penetration stats. Prefer more localized and domain-specific statistics, if available.
 * Third-party resources:
-    * [iOS Support Matrix](http://iossupportmatrix.com): Useful for determining which specific device models are ruled out by a given minimum OS version requirement.
+    * [iOS Support Matrix](https://iossupportmatrix.com): Useful for determining which specific device models are ruled out by a given minimum OS version requirement.
     * [DavidSmith: iOS Version Stats](https://david-smith.org/iosversionstats/): Version penetration stats for David Smith’s Audiobooks apps.
     * [Mixpanel Trends: iOS versions](https://mixpanel.com/trends/#report/ios_frag): Version penetration stats from Mixpanel.
 
@@ -243,9 +243,9 @@ If you're stuck with an earlier iOS version, [Masonry/SnapKit][snapkit-github] r
 * [View-Interactor-Presenter-Entity-Routing (VIPER)][viper]
     * Rather exotic architecture that might be worth looking into in larger projects, where even MVVM feels too cluttered and testability is a major concern.
 
-[mvcs]: http://programmers.stackexchange.com/questions/184396/mvcs-model-view-controller-store
+[mvcs]: https://programmers.stackexchange.com/questions/184396/mvcs-model-view-controller-store
 [mvvm]: https://www.objc.io/issues/13-architecture/mvvm/
-[sprynthesis-mvvm]: http://www.sprynthesis.com/2014/12/06/reactivecocoa-mvvm-introduction/
+[sprynthesis-mvvm]: https://www.sprynthesis.com/2014/12/06/reactivecocoa-mvvm-introduction/
 [viper]: https://www.objc.io/issues/13-architecture/viper/
 
 ### “Event” Patterns
@@ -293,7 +293,7 @@ Objective-C:
 Otherwise, you may encounter strange bugs when the system doesn't call `updateConstraints()` as you would expect it to. [This blog post][edward-huynh-requiresconstraintbasedlayout] by Edward Huynh offers a more detailed explanation.
 
 [wwdc-autolayout-mysteries]: https://developer.apple.com/videos/wwdc/2015/?id=219
-[edward-huynh-requiresconstraintbasedlayout]: http://www.edwardhuynh.com/blog/2013/11/24/the-mystery-of-the-requiresconstraintbasedlayout/
+[edward-huynh-requiresconstraintbasedlayout]: https://www.edwardhuynh.com/blog/2013/11/24/the-mystery-of-the-requiresconstraintbasedlayout/
 
 ### Controllers
 
@@ -311,7 +311,7 @@ FooViewController *fooViewController = [[FooViewController alloc] initWithViewMo
 
 Try to avoid bloating your view controllers with logic that can safely reside in other places. Soroush Khanlou has a [good writeup][khanlou-destroy-massive-vc] of how to achieve this, and architectures like [MVVM](#architecture) treat view controllers as views, thereby greatly reducing their complexity.
 
-[khanlou-destroy-massive-vc]: http://khanlou.com/2014/09/8-patterns-to-help-you-destroy-massive-view-controller/
+[khanlou-destroy-massive-vc]: https://khanlou.com/2014/09/8-patterns-to-help-you-destroy-massive-view-controller/
 
 ## Stores
 
@@ -343,7 +343,7 @@ If you don't want to use signals, futures or similar mechanisms to represent you
 
 [Asset catalogs][asset-catalogs] are the best way to manage all your project's visual assets. They can hold both universal and device-specific (iPhone 4-inch, iPhone Retina, iPad, etc.) assets and will automatically serve the correct ones for a given name. Teaching your designer(s) how to add and commit things there (Xcode has its own built-in Git client) can save a lot of time that would otherwise be spent copying stuff from emails or other channels to the codebase. It also allows them to instantly try out their changes and iterate if needed.
 
-[asset-catalogs]: http://help.apple.com/xcode/mac/8.0/#/dev10510b1f7
+[asset-catalogs]: https://help.apple.com/xcode/mac/8.0/#/dev10510b1f7
 
 ### Using Bitmap Images
 
@@ -353,13 +353,13 @@ Asset catalogs expose only the names of image sets, abstracting away the actual 
 
 You can include the original [vector graphics (PDFs)][vector-assets] produced by designers into the asset catalogs, and have Xcode automatically generate the bitmaps from that. This reduces the complexity of your project (the number of files to manage.)
 
-[vector-assets]: http://martiancraft.com/blog/2014/09/vector-images-xcode6/
+[vector-assets]: https://martiancraft.com/blog/2014/09/vector-images-xcode6/
 
 ### Image optimisation
 
 Xcode automatically tries to optimise resources living in asset catalogs (yet another reason to use them). Developers can choose from lossless and lossy compression algorithms. App icons are an exception: Apps with large or unoptimised app icons are known to be rejected by Apple. For app icons and more advanced optimisation of PNG files we recommend using [pngcrush][pngcrush-website] or [ImageOptim][imageoptim-website], its GUI counterpart.
 
-[pngcrush-website]: http://pmt.sourceforge.net/pngcrush/
+[pngcrush-website]: https://pmt.sourceforge.net/pngcrush/
 [imageoptim-website]:https://imageoptim.com/mac
 
 
@@ -439,7 +439,7 @@ class FooViewController : UIViewController, FoobarDelegate {
 
 The most important point is to keep these consistent across your project's classes.
 
-[nshipster-pragma-marks]: http://nshipster.com/pragma/
+[nshipster-pragma-marks]: https://nshipster.com/pragma/
 
 ### External Style Guides
 
@@ -450,7 +450,7 @@ Futurice does not have company-level guidelines for coding style. It can however
 * Google: [Objective-C](https://google.github.io/styleguide/objcguide.xml)
 * The New York Times: [Objective-C](https://github.com/NYTimes/objective-c-style-guide)
 * Sam Soffes: [Objective-C](https://gist.github.com/soffes/812796)
-* Luke Redpath: [Objective-C](http://lukeredpath.co.uk/blog/2011/06/28/my-objective-c-style-guide/)
+* Luke Redpath: [Objective-C](https://lukeredpath.co.uk/blog/2011/06/28/my-objective-c-style-guide/)
 
 ## Security
 
@@ -514,7 +514,7 @@ Recommendations:
 - Set the _“Mode of Analysis for ‘Analyze’”_ build setting to _Shallow (faster)_.
 - Set the _“Mode of Analysis for ‘Build’”_ build setting to _Deep_.
 
-### [Faux Pas](http://fauxpasapp.com/)
+### [Faux Pas](https://fauxpasapp.com/)
 
 Created by our very own [Ali Rantakari][ali-rantakari-twitter], Faux Pas is a fabulous static error detection tool. It analyzes your codebase and finds issues you had no idea even existed. There is no Swift support yet, but the tool also offers plenty of language-agnostic rules. Be sure to run it before shipping any iOS (or Mac) app!
 
@@ -528,8 +528,8 @@ When your app crashes, Xcode does not break into the debugger by default. To ach
 
 For view debugging, [Reveal][reveal] and [Spark Inspector][spark-inspector] are two powerful visual inspectors that can save you hours of time, especially if you're using Auto Layout and want to locate views that are collapsed or off-screen. Xcode also has integrated [view debugger][xcode-view-debugging] which is good enough and free to use.
 
-[reveal]: http://revealapp.com/
-[spark-inspector]: http://sparkinspector.com
+[reveal]: https://revealapp.com/
+[spark-inspector]: https://sparkinspector.com
 [xcode-view-debugging]: https://developer.apple.com/library/prerelease/content/documentation/DeveloperTools/Conceptual/debugging_with_xcode/chapters/special_debugging_workflows.html
 
 ### Profiling
@@ -567,7 +567,7 @@ This has the additional advantage of allowing you to swap out the entire Analyti
 First you should make your app send crash logs onto a server somewhere so that you can access them. You can implement this manually (using [PLCrashReporter][plcrashreporter] and your own backend) but it’s recommended that you use an existing service instead — for example one of the following:
 
 * [Fabric](https://get.fabric.io)
-* [HockeyApp](http://hockeyapp.net)
+* [HockeyApp](https://hockeyapp.net)
 * [Crittercism](https://www.crittercism.com)
 * [Splunk MINTexpress](https://mint.splunk.com)
 * [Instabug](https://instabug.com/)
@@ -584,7 +584,7 @@ This section contains an overview of this topic — please refer here for more c
 - [Samantha Marshall: Managing Xcode][pewpew-managing-xcode]
 
 [apple-xcode-concepts]: https://developer.apple.com/library/ios/featuredarticles/XcodeConcepts/
-[pewpew-managing-xcode]: http://pewpewthespells.com/blog/managing_xcode.html
+[pewpew-managing-xcode]: https://pewpewthespells.com/blog/managing_xcode.html
 
 ### Build Configurations
 
@@ -592,7 +592,7 @@ Even simple apps can be built in different ways. The most basic separation that 
 
 However, this is a bit too simple for real-world applications. You might – no, [_should!_][futurice-environments] – have different environments for testing, staging and other activities related to your service. Each might have its own base URL, log level, bundle identifier (so you can install them side-by-side), provisioning profile and so on. Therefore a simple debug/release distinction won't cut it. You can add more build configurations on the "Info" tab of your project settings in Xcode.
 
-[futurice-environments]: http://futurice.com/blog/five-environments-you-cannot-develop-without
+[futurice-environments]: https://futurice.com/blog/five-environments-you-cannot-develop-without
 
 #### `xcconfig` files for build settings
 
@@ -648,9 +648,9 @@ Besides certificates, there are also __provisioning profiles__, which are basica
     * __App Store:__ This profile has no list of allowed devices, as anyone can install it through Apple's official distribution channel. This profile is required for all App Store releases.
     * __Enterprise:__ Just like App Store, there is no device whitelist, and the app can be installed by anyone with access to the enterprise's internal "app store", which can be just a website with links. This profile is available only on Enterprise accounts.
 
-[jared-sinclair-signing-tips]: http://blog.jaredsinclair.com/post/116436789850/
+[jared-sinclair-signing-tips]: https://blog.jaredsinclair.com/post/116436789850/
 [testflight]: https://developer.apple.com/testflight/
-[testflight-discussion]: http://blog.supertop.co/post/108759935377/app-developer-friends-try-testflight
+[testflight-discussion]: https://blog.supertop.co/post/108759935377/app-developer-friends-try-testflight
 
 To sync all certificates and profiles to your machine, go to Accounts in Xcode's Preferences, add your Apple ID if needed, and double-click your team name. There is a refresh button at the bottom, but sometimes you just need to restart Xcode to make everything show up.
 
@@ -684,13 +684,13 @@ Whenever possible, design your IAP system to store the content for sale server-s
 
 For more information on this topic, check out the [Futurice blog: Validating in-app purchases in your iOS app][futu-blog-iap].
 
-[futu-blog-iap]: http://futurice.com/blog/validating-in-app-purchases-in-your-ios-app
+[futu-blog-iap]: https://futurice.com/blog/validating-in-app-purchases-in-your-ios-app
 
 ## License
 
 [Futurice][futurice] • Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-[futurice]: http://futurice.com/
+[futurice]: https://futurice.com/
 
 
 ## More Ideas
